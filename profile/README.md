@@ -12,7 +12,7 @@ HerTech 从北美科技女性社群出发，用 AI 构建让职业旅途更有�
 | App | 链接（links）| 介绍（Description） | 状态（Status） |                                                                                      
 |-----|------|--------|--------| 
 | **Elara** | Web (TBD), AppStore (TBD) | AI research assistant · AI 科研助理 | 📋 To Do | 
-| **Inara** | AppStore (TBD) | AI companion for life and career · AI 电子闺蜜和职业教练 | 🧪 Beta |                              
+| **Inara** | [AppStore](https://apps.apple.com/us/app/inara/id6763426092) | AI companion for life and career · AI 电子闺蜜和职业教练 | 🧪 Beta |                              
 | **Echo** | [Web](https://echo-web-1086927082786.us-east4.run.app/) | AI-powered podcast studio · AI 播客工作室 | ✅ Live |  
 
 And open-source skills 
